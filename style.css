@@ -10,6 +10,7 @@ h1 { color: var(--gold); margin: 8px 0 12px; line-height: 1.2; }
 .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px; }
 .btn { display: inline-block; padding: 12px 26px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #fff; }
 .btn.fb { background: var(--fb); }
+.btn.play { background: #3fae4f; font-size: 19px; }
 .muted { color: var(--muted); }
 .small { font-size: 14px; }
 footer { text-align: center; padding: 20px; font-size: 14px; border-top: 1px solid #ffffff14; }
