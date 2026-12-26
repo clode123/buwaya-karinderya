@@ -1,0 +1,19 @@
+:root { --bg: #171b2b; --ink: #f4f1e8; --muted: #a9adbd; --gold: #ffc93c; --fb: #1778f2; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--gold); }
+.hero img { display: block; width: 100%; max-height: 360px; object-fit: cover; }
+.home { max-width: 640px; margin: -56px auto 0; padding: 0 20px 40px; text-align: center; position: relative; }
+.icon { width: 112px; height: 112px; border-radius: 24px; border: 4px solid var(--bg); }
+h1 { color: var(--gold); margin: 8px 0 12px; line-height: 1.2; }
+.pitch { margin: 0 0 24px; }
+.links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px; }
+.btn { display: inline-block; padding: 12px 26px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #fff; }
+.btn.fb { background: var(--fb); }
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+footer { text-align: center; padding: 20px; font-size: 14px; border-top: 1px solid #ffffff14; }
+.doc { max-width: 720px; margin: 0 auto; padding: 32px 20px 60px; }
+.doc h1 { margin-top: 16px; }
+.doc h2 { color: var(--gold); font-size: 20px; margin: 28px 0 6px; }
+.back { text-decoration: none; font-size: 15px; }
