@@ -39,4 +39,4 @@ footer { text-align: center; padding: 20px; font-size: 14px; border-top: 1px sol
 .choice .what span { font-size: 14px; }
 .choice.go { background: #2b7d39; color: #fff; }
 .choice.test { background: var(--gold); color: var(--bg); }
-.choice.itch { background: #ffffff12; color: var(--ink); box-shadow: inset 0 0 0 1px #ffffff40; }
+.choice.itch { background: #c93a3a; color: #fff; }
